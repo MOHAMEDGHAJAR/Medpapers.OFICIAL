@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medpapers — Atualizações médicas por especialidade</title>
+    <meta name="description" content="Curadoria médica mensal com os artigos mais relevantes por especialidade." />
+    <meta name="author" content="Medpapers" />
+
+    <meta property="og:title" content="Medpapers" />
+    <meta property="og:description" content="Atualizações médicas por especialidade. Direto ao ponto." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/og-image.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@medpapers" />
+    <meta name="twitter:image" content="/og-image.png" />
+    <link rel="icon" href="/favicon.ico" />
+    <script>
+      // Diagnóstico: exibir erros de inicialização em tela
+      (function () {
+        function showBootError(text) {
+          var el = document.getElementById('boot-check');
+          if (!el) return;
+          el.style.whiteSpace = 'pre-wrap';
+          el.style.border = '1px solid #fca5a5';
+          el.style.background = '#fee2e2';
+          el.style.color = '#7f1d1d';
+          el.textContent = 'Erro na inicialização: ' + text;
+        }
+        window.addEventListener('error', function (e) {
+          try { showBootError(e.error && e.error.message ? e.error.message : e.message || String(e)); } catch (_) {}
+        });
+        window.addEventListener('unhandledrejection', function (e) {
+          try { showBootError(e.reason && e.reason.message ? e.reason.message : String(e.reason)); } catch (_) {}
+        });
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-BtUO3u5F.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CGM5-gVW.css">
+  </head>
+
+  <body>
+    <div id="boot-check" style="padding:12px;margin:12px;border:1px solid #e5e7eb;border-radius:8px;color:#374151;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial">Carregando a interface…</div>
+    <div id="root"></div>
+  </body>
+</html>
